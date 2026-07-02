@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monitors - Datadog Dashboard</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="../shared-dashboard.css">
+</head>
+<body>
+<script>if(!sessionStorage.getItem("loggedIn"))window.location.href="../login.html";</script>
+<aside class="sidebar">
+  <a class="brand" href="../index.html"><i class="fa-solid fa-database"></i><span>DATADOG</span></a>
+  <nav class="nav">
+    <a href="../index.html"><i class="fa-solid fa-gauge"></i>Overview</a>
+    <a href="../datadog-integration/index.html"><i class="fa-solid fa-plug"></i>Datadog Integration</a>
+    <a href="../metrics/index.html"><i class="fa-solid fa-chart-line"></i>Metrics</a>
+    <a href="../apm/index.html"><i class="fa-solid fa-layer-group"></i>APM</a>
+    <a href="../infrastructure/index.html"><i class="fa-solid fa-server"></i>Infrastructure</a>
+    <a href="../log-analytics/index.html"><i class="fa-solid fa-file-lines"></i>Logs</a>
+    <a href="../realtime-monitoring/index.html"><i class="fa-solid fa-gauge-high"></i>Real-Time Dashboard</a>
+    <a href="../alert-management/index.html"><i class="fa-solid fa-bell"></i>Alerts</a>
+    <a class="active" href="../monitors/index.html"><i class="fa-solid fa-display"></i>Monitors</a>
+    <a href="../dashboards/index.html"><i class="fa-solid fa-table-columns"></i>Dashboards</a>
+    <a href="../integrations/index.html"><i class="fa-solid fa-puzzle-piece"></i>Integrations</a>
+    <a href="../reports/index.html"><i class="fa-solid fa-chart-bar"></i>Reports</a>
+    <a href="../ai-observability/index.html"><i class="fa-solid fa-robot"></i>AI Observability</a>
+    <a href="../settings/index.html"><i class="fa-solid fa-gear"></i>Settings</a>
+  </nav>
+  <div class="status-box">
+    <h3>Datadog Status</h3>
+    <div class="status-ok"><span class="status-dot"></span>All Systems Operational</div>
+    <p>datadoghq.com · dd_api_••••••</p>
+  </div>
+</aside>
+<main class="main">
+  <header class="topbar"><div><h1>Monitors</h1><p>Threshold-based monitors watching your infrastructure and services.</p></div><div class="top-actions"><button class="primary-btn"><i class="fa-solid fa-plus"></i> New Monitor</button><div class="avatar" data-user-avatar>A</div></div></header>
+  <section class="content">
+    <div class="kpi-grid">
+      <div class="kpi"><div class="kpi-top"><span class="kpi-label">Total Monitors</span><span class="kpi-icon"><i class="fa-solid fa-display"></i></span></div><div class="kpi-value">16</div><div class="kpi-sub">Across all modules</div></div>
+      <div class="kpi"><div class="kpi-top"><span class="kpi-label">OK</span><span class="kpi-icon" style="background:#dcfce7;color:#15803d;"><i class="fa-solid fa-circle-check"></i></span></div><div class="kpi-value" style="color:#15803d;">11</div><div class="kpi-sub">Healthy</div></div>
+      <div class="kpi"><div class="kpi-top"><span class="kpi-label">Alerting</span><span class="kpi-icon" style="background:#fee2e2;color:#dc2626;"><i class="fa-solid fa-triangle-exclamation"></i></span></div><div class="kpi-value" style="color:#dc2626;">3</div><div class="kpi-sub">Breaching threshold</div></div>
+      <div class="kpi"><div class="kpi-top"><span class="kpi-label">Muted</span><span class="kpi-icon"><i class="fa-solid fa-volume-xmark"></i></span></div><div class="kpi-value">2</div><div class="kpi-sub">Silenced</div></div>
+    </div>
+    <div class="cards">
+      <div class="mini-card"><i class="fa-solid fa-microchip"></i><h3>CPU Usage &gt; 80%</h3><p>infrastructure · host: all</p><span class="pill green" style="margin-top:8px;display:inline-flex;">OK</span></div>
+      <div class="mini-card"><i class="fa-solid fa-hard-drive"></i><h3>Disk Space &lt; 15%</h3><p>infrastructure · host: db-primary-02</p><span class="pill red" style="margin-top:8px;display:inline-flex;">Alerting</span></div>
+      <div class="mini-card"><i class="fa-solid fa-clock"></i><h3>APM P95 Latency &gt; 300ms</h3><p>apm · service: payment-service</p><span class="pill red" style="margin-top:8px;display:inline-flex;">Alerting</span></div>
+      <div class="mini-card"><i class="fa-solid fa-memory"></i><h3>Memory Usage &gt; 85%</h3><p>infrastructure · host: worker-node-05</p><span class="pill amber" style="margin-top:8px;display:inline-flex;">Warn</span></div>
+      <div class="mini-card"><i class="fa-solid fa-file-lines"></i><h3>Error Log Volume Spike</h3><p>log-analytics · service: all</p><span class="pill green" style="margin-top:8px;display:inline-flex;">OK</span></div>
+      <div class="mini-card"><i class="fa-solid fa-robot"></i><h3>Anomaly Score &gt; 0.9</h3><p>ai-observability · model: forecast-v2</p><span class="pill green" style="margin-top:8px;display:inline-flex;">OK</span></div>
+      <div class="mini-card"><i class="fa-solid fa-network-wired"></i><h3>Network Throughput Drop</h3><p>realtime-monitoring · region: us-east</p><span class="pill amber" style="margin-top:8px;display:inline-flex;">Warn</span></div>
+      <div class="mini-card"><i class="fa-solid fa-plug"></i><h3>Integration Sync Failure</h3><p>datadog-integration · api: metrics</p><span class="pill green" style="margin-top:8px;display:inline-flex;">OK</span></div>
+    </div>
+  </section>
+</main>
+<script src="../shared-dashboard.js"></script>
+</body>
+</html>

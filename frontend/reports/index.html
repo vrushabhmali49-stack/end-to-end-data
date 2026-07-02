@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reports - Datadog Dashboard</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="../shared-dashboard.css">
+</head>
+<body>
+<script>if(!sessionStorage.getItem("loggedIn"))window.location.href="../login.html";</script>
+<aside class="sidebar">
+  <a class="brand" href="../index.html"><i class="fa-solid fa-database"></i><span>DATADOG</span></a>
+  <nav class="nav">
+    <a href="../index.html"><i class="fa-solid fa-gauge"></i>Overview</a>
+    <a href="../datadog-integration/index.html"><i class="fa-solid fa-plug"></i>Datadog Integration</a>
+    <a href="../metrics/index.html"><i class="fa-solid fa-chart-line"></i>Metrics</a>
+    <a href="../apm/index.html"><i class="fa-solid fa-layer-group"></i>APM</a>
+    <a href="../infrastructure/index.html"><i class="fa-solid fa-server"></i>Infrastructure</a>
+    <a href="../log-analytics/index.html"><i class="fa-solid fa-file-lines"></i>Logs</a>
+    <a href="../realtime-monitoring/index.html"><i class="fa-solid fa-gauge-high"></i>Real-Time Dashboard</a>
+    <a href="../alert-management/index.html"><i class="fa-solid fa-bell"></i>Alerts</a>
+    <a href="../monitors/index.html"><i class="fa-solid fa-display"></i>Monitors</a>
+    <a href="../dashboards/index.html"><i class="fa-solid fa-table-columns"></i>Dashboards</a>
+    <a href="../integrations/index.html"><i class="fa-solid fa-puzzle-piece"></i>Integrations</a>
+    <a class="active" href="../reports/index.html"><i class="fa-solid fa-chart-bar"></i>Reports</a>
+    <a href="../ai-observability/index.html"><i class="fa-solid fa-robot"></i>AI Observability</a>
+    <a href="../settings/index.html"><i class="fa-solid fa-gear"></i>Settings</a>
+  </nav>
+  <div class="status-box">
+    <h3>Datadog Status</h3>
+    <div class="status-ok"><span class="status-dot"></span>All Systems Operational</div>
+    <p>datadoghq.com · dd_api_••••••</p>
+  </div>
+</aside>
+<main class="main">
+  <header class="topbar">
+    <div><h1>Reports</h1><p>Daily, weekly and monthly monitoring reports &amp; exports.</p></div>
+    <div class="profile"><div class="profile-icon" data-user-avatar>A</div><div><h4 data-user-name>Admin User</h4><span>Administrator</span></div></div>
+  </header>
+
+  <div class="report-control">
+    <div class="tabs">
+      <button class="tab-btn active">Daily</button>
+      <button class="tab-btn">Weekly</button>
+      <button class="tab-btn">Monthly</button>
+    </div>
+    <div class="date-box"><i class="fa-solid fa-calendar"></i><input type="date" value="2026-07-01"> to <input type="date" value="2026-07-02"></div>
+  </div>
+
+  <div class="stats-grid">
+    <div class="stat-card"><div class="stat-title">Reports Generated</div><div class="stat-value">142</div><div class="stat-change">+12 this week</div></div>
+    <div class="stat-card"><div class="stat-title">Avg Uptime</div><div class="stat-value">99.98%</div><div class="stat-change">+0.02%</div></div>
+    <div class="stat-card"><div class="stat-title">Avg Response Time</div><div class="stat-value">245ms</div><div class="stat-change red">+8ms</div></div>
+    <div class="stat-card"><div class="stat-title">Alerts Logged</div><div class="stat-value">18</div><div class="stat-change red">+3 today</div></div>
+    <div class="stat-card"><div class="stat-title">Data Points</div><div class="stat-value">4.2M</div><div class="stat-change">+180K</div></div>
+  </div>
+
+  <div class="charts-grid">
+    <div class="card">
+      <div class="card-title"><h3>Report Generation Trend</h3><span class="badge">Last 14 days</span></div>
+      <div class="chart-box"><div class="chart" data-bars="8,10,7,12,15,11,9,14,16,13,10,17,15,12"></div></div>
+    </div>
+    <div class="card">
+      <div class="card-title"><h3>Module Coverage</h3><span class="badge">9 modules</span></div>
+      <div class="chart-box"><div class="chart" data-bars="14,12,16,10,9,13,11,15,8"></div></div>
+    </div>
+  </div>
+
+  <div class="bottom-grid">
+    <div class="ai-card">
+      <h3><i class="fa-solid fa-robot"></i>&nbsp; AI-Generated Insights</h3>
+      <p>Automated summary based on this period's monitoring data across all modules.</p>
+      <ul class="ai-insights">
+        <li>CPU usage trended 5% lower than last week across infrastructure hosts.</li>
+        <li>Payment-service latency is the main driver of this week's critical alerts.</li>
+        <li>Log volume spiked briefly at 14:00 but resolved without incident.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <div class="panel-title"><h2>Module Status</h2></div>
+      <ul class="service-list">
+        <li>Infrastructure <span class="status good">Healthy</span></li>
+        <li>APM <span class="status good">Healthy</span></li>
+        <li>Real-Time Monitoring <span class="status good">Healthy</span></li>
+        <li>Alert Management <span class="status warning">Warning</span></li>
+        <li>AI Observability <span class="status good">Healthy</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="table-card">
+    <div class="card-title"><h3>Report History</h3></div>
+    <table>
+      <thead><tr><th>Report</th><th>Type</th><th>Generated By</th><th>Date</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>Daily Infrastructure Summary</td><td>Daily</td><td>admin</td><td>Jul 02, 2026</td><td><span class="status good">Ready</span></td></tr>
+        <tr><td>Weekly APM Performance</td><td>Weekly</td><td>aditya</td><td>Jun 29, 2026</td><td><span class="status good">Ready</span></td></tr>
+        <tr><td>Monthly Alert Trends</td><td>Monthly</td><td>varad</td><td>Jun 30, 2026</td><td><span class="status good">Ready</span></td></tr>
+        <tr><td>Log Analytics Digest</td><td>Weekly</td><td>shourya</td><td>Jun 28, 2026</td><td><span class="status warning">Processing</span></td></tr>
+      </tbody>
+    </table>
+    <div class="buttons">
+      <button class="btn pdf-btn"><i class="fa-solid fa-file-pdf"></i> Export PDF</button>
+      <button class="btn excel-btn"><i class="fa-solid fa-file-excel"></i> Export Excel</button>
+    </div>
+  </div>
+
+  <footer>Reports are generated automatically from live monitoring data. Last refreshed just now.</footer>
+</main>
+<script src="../shared-dashboard.js"></script>
+<script>
+  document.querySelectorAll('.tab-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.tab-btn').forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>

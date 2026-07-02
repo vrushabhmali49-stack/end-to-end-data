@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Integrations - Datadog Dashboard</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="../shared-dashboard.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script>if(!sessionStorage.getItem("loggedIn"))window.location.href="../login.html";</script>
+<aside class="sidebar">
+  <a class="brand" href="../index.html"><i class="fa-solid fa-database"></i><span>DATADOG</span></a>
+  <nav class="nav">
+    <a href="../index.html"><i class="fa-solid fa-gauge"></i>Overview</a>
+    <a href="../datadog-integration/index.html"><i class="fa-solid fa-plug"></i>Datadog Integration</a>
+    <a href="../metrics/index.html"><i class="fa-solid fa-chart-line"></i>Metrics</a>
+    <a href="../apm/index.html"><i class="fa-solid fa-layer-group"></i>APM</a>
+    <a href="../infrastructure/index.html"><i class="fa-solid fa-server"></i>Infrastructure</a>
+    <a href="../log-analytics/index.html"><i class="fa-solid fa-file-lines"></i>Logs</a>
+    <a href="../realtime-monitoring/index.html"><i class="fa-solid fa-gauge-high"></i>Real-Time Dashboard</a>
+    <a href="../alert-management/index.html"><i class="fa-solid fa-bell"></i>Alerts</a>
+    <a href="../monitors/index.html"><i class="fa-solid fa-display"></i>Monitors</a>
+    <a href="../dashboards/index.html"><i class="fa-solid fa-table-columns"></i>Dashboards</a>
+    <a class="active" href="../integrations/index.html"><i class="fa-solid fa-puzzle-piece"></i>Integrations</a>
+    <a href="../reports/index.html"><i class="fa-solid fa-chart-bar"></i>Reports</a>
+    <a href="../ai-observability/index.html"><i class="fa-solid fa-robot"></i>AI Observability</a>
+    <a href="../settings/index.html"><i class="fa-solid fa-gear"></i>Settings</a>
+  </nav>
+  <div class="status-box">
+    <h3>Datadog Status</h3>
+    <div class="status-ok"><span class="status-dot"></span>All Systems Operational</div>
+    <p>datadoghq.com · dd_api_••••••</p>
+  </div>
+</aside>
+<main class="main">
+  <header class="topbar"><div><h1>Integrations</h1><p>Connect Datadog to the tools and platforms in your stack.</p></div><div class="top-actions"><button class="icon-btn"><i class="fa-solid fa-magnifying-glass"></i></button><div class="avatar" data-user-avatar>A</div></div></header>
+  <section class="content">
+    <div class="kpi-grid">
+      <div class="kpi"><div class="kpi-top"><span class="kpi-label">Connected</span><span class="kpi-icon" style="background:#dcfce7;color:#15803d;"><i class="fa-solid fa-plug-circle-check"></i></span></div><div class="kpi-value" style="color:#15803d;">6</div><div class="kpi-sub">Active integrations</div></div>
+      <div class="kpi"><div class="kpi-top"><span class="kpi-label">Available</span><span class="kpi-icon"><i class="fa-solid fa-shapes"></i></span></div><div class="kpi-value">12</div><div class="kpi-sub">Ready to connect</div></div>
+      <div class="kpi"><div class="kpi-top"><span class="kpi-label">Data Synced</span><span class="kpi-icon"><i class="fa-solid fa-arrows-rotate"></i></span></div><div class="kpi-value">2.4M</div><div class="kpi-sub">Events today</div></div>
+      <div class="kpi"><div class="kpi-top"><span class="kpi-label">Sync Errors</span><span class="kpi-icon" style="background:#fee2e2;color:#dc2626;"><i class="fa-solid fa-triangle-exclamation"></i></span></div><div class="kpi-value" style="color:#dc2626;">1</div><div class="kpi-sub">Needs attention</div></div>
+    </div>
+    <div class="cards">
+      <div class="mini-card"><i class="fa-brands fa-aws"></i><h3>AWS</h3><p>Metrics, logs and traces from your AWS resources.</p><span class="pill green" style="margin-top:8px;display:inline-flex;">Connected</span></div>
+      <div class="mini-card"><i class="fa-brands fa-docker"></i><h3>Docker</h3><p>Container-level performance and health metrics.</p><span class="pill green" style="margin-top:8px;display:inline-flex;">Connected</span></div>
+      <div class="mini-card"><i class="fa-solid fa-dharmachakra"></i><h3>Kubernetes</h3><p>Cluster, pod and node monitoring.</p><span class="pill green" style="margin-top:8px;display:inline-flex;">Connected</span></div>
+      <div class="mini-card"><i class="fa-brands fa-github"></i><h3>GitHub</h3><p>Deployment tracking and CI/CD pipeline visibility.</p><span class="pill green" style="margin-top:8px;display:inline-flex;">Connected</span></div>
+      <div class="mini-card"><i class="fa-brands fa-slack"></i><h3>Slack</h3><p>Route alerts and notifications to your team channels.</p><span class="pill green" style="margin-top:8px;display:inline-flex;">Connected</span></div>
+      <div class="mini-card"><i class="fa-solid fa-bullhorn"></i><h3>PagerDuty</h3><p>Escalate critical incidents automatically.</p><span class="pill amber" style="margin-top:8px;display:inline-flex;">Sync Error</span></div>
+      <div class="mini-card"><i class="fa-brands fa-google"></i><h3>Google Cloud</h3><p>Monitor GCP compute, storage and networking.</p><span class="pill blue" style="margin-top:8px;display:inline-flex;">Not Connected</span></div>
+      <div class="mini-card"><i class="fa-brands fa-microsoft"></i><h3>Azure</h3><p>Monitor Azure VMs, functions and databases.</p><span class="pill blue" style="margin-top:8px;display:inline-flex;">Not Connected</span></div>
+    </div>
+  </section>
+</main>
+<script src="../shared-dashboard.js"></script>
+</body>
+</html>
